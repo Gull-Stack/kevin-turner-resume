@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin D. Turner - Executive Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #fff;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.75in;
+            font-size: 11pt;
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #1e3a8a;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .name {
+            font-size: 28pt;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .title {
+            font-size: 16pt;
+            font-weight: 600;
+            color: #1e3a8a;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            font-size: 12pt;
+            font-style: italic;
+            color: #6b7280;
+            margin-bottom: 20px;
+        }
+        
+        .contact {
+            font-size: 11pt;
+            color: #374151;
+            margin-bottom: 15px;
+        }
+        
+        .credential {
+            font-size: 13pt;
+            font-weight: 600;
+            color: #dc2626;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-header {
+            font-size: 16pt;
+            font-weight: 700;
+            color: #1e3a8a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-top: 2px solid #1e3a8a;
+            border-bottom: 1px solid #1e3a8a;
+            padding: 8px 0;
+            margin-bottom: 20px;
+        }
+        
+        .summary {
+            font-size: 12pt;
+            line-height: 1.7;
+            text-align: justify;
+            color: #374151;
+        }
+        
+        .competencies {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            text-align: center;
+        }
+        
+        .competency {
+            font-size: 11pt;
+            font-weight: 600;
+            color: #1e3a8a;
+            padding: 8px;
+            border: 1px solid #e5e7eb;
+            border-radius: 4px;
+            background: #f8fafc;
+        }
+        
+        .job {
+            margin-bottom: 30px;
+        }
+        
+        .company {
+            font-size: 14pt;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 5px;
+        }
+        
+        .location {
+            font-size: 11pt;
+            font-style: italic;
+            color: #6b7280;
+            float: right;
+            margin-top: -20px;
+        }
+        
+        .job-title {
+            font-size: 13pt;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 3px;
+        }
+        
+        .dates {
+            font-size: 10pt;
+            font-style: italic;
+            color: #6b7280;
+            margin-bottom: 12px;
+        }
+        
+        .job-description {
+            font-size: 11pt;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .subsection {
+            margin-bottom: 15px;
+        }
+        
+        .subsection-header {
+            font-size: 12pt;
+            font-weight: 600;
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            border-left: 3px solid #1e3a8a;
+            padding-left: 10px;
+        }
+        
+        .achievement {
+            margin-bottom: 5px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .achievement::before {
+            content: "•";
+            color: #1e3a8a;
+            font-weight: 600;
+            position: absolute;
+            left: 0;
+        }
+        
+        .metric {
+            font-weight: 600;
+            color: #dc2626;
+        }
+        
+        .military {
+            background: linear-gradient(90deg, #fef2f2 0%, #fff 100%);
+            border-left: 4px solid #dc2626;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .military .job-title {
+            color: #dc2626;
+            font-weight: 700;
+        }
+        
+        .education-item {
+            margin-bottom: 8px;
+        }
+        
+        .degree {
+            font-weight: 600;
+            color: #111827;
+        }
+        
+        .school {
+            color: #374151;
+        }
+        
+        .year {
+            font-style: italic;
+            color: #6b7280;
+        }
+        
+        .award {
+            margin-bottom: 4px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .award::before {
+            content: "▶";
+            color: #dc2626;
+            font-size: 8pt;
+            position: absolute;
+            left: 0;
+            top: 3px;
+        }
+        
+        .award .metric {
+            font-weight: 600;
+        }
+        
+        .footer {
+            text-align: center;
+            font-style: italic;
+            color: #6b7280;
+            font-size: 10pt;
+            margin-top: 30px;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 15px;
+        }
+        
+        @media print {
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 0.5in;
+            }
+            
+            .section {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">Kevin D. Turner</div>
+        <div class="title">Healthcare Executive | Academic-Community Integration Leader</div>
+        <div class="subtitle">Population Health • Advanced Practice Workflows • Multi-Site Operations</div>
+        <div class="contact">
+            108 Plumeria Pl., Lancaster, PA 17602<br>
+            (717) 517-0449 | kdturner47@gmail.com
+        </div>
+        <div class="credential">Fellow, American College of Healthcare Executives (FACHE)</div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">Executive Summary</div>
+        <div class="summary">
+            Strategic healthcare executive with <span class="metric">15+ years</span> leading academic and community-based ambulatory networks. Currently oversees <span class="metric">45 primary care practices</span> generating <span class="metric">$120M+ net revenue</span> across multi-county service area. Proven expertise in <strong>population health initiatives</strong>, <strong>team-based care models</strong>, and <strong>advanced practice provider integration</strong>. Military-trained operational leader with demonstrated success in complex, high-stakes healthcare environments serving diverse populations.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">Core Competencies</div>
+        <div class="competencies">
+            <div class="competency">Primary Care Service Line Strategy</div>
+            <div class="competency">Academic-Community Integration</div>
+            <div class="competency">Population Health Initiatives</div>
+            <div class="competency">Advanced Practice Workflows</div>
+            <div class="competency">Financial & Operational Excellence</div>
+            <div class="competency">Team-Based Care Models</div>
+            <div class="competency">Strategic Planning & Execution</div>
+            <div class="competency">Performance Improvement (Lean/LMS)</div>
+            <div class="competency">Physician Leadership Partnership</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">Professional Experience</div>
+        
+        <div class="job">
+            <div class="company">PENN MEDICINE LG HEALTH PHYSICIANS</div>
+            <div class="location">Lancaster, PA</div>
+            <div class="job-title">Vice President Primary Care and Ambulatory Network</div>
+            <div class="dates">August 2021 – Present</div>
+            <div class="job-description">
+                Lead academic and community-based ambulatory operations across <span class="metric">45 primary care practices</span> and outpatient centers serving Lancaster County and neighboring regions. Partner with Medical Directors to drive service line strategy, population health initiatives, and advanced practice provider integration across Penn Medicine's healthcare network.
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Service Line Leadership & Strategy</div>
+                <div class="achievement">Direct operations for <span class="metric">$120M+ net revenue</span> service line with <span class="metric">$155M+ operating expenses</span> across academic and community settings</div>
+                <div class="achievement">Developed and executed comprehensive <span class="metric">5-year primary care growth strategy</span> with ambulatory outpatient strategy stakeholder team</div>
+                <div class="achievement">Enhanced access to care through innovative service delivery models, reducing patient wait times by <span class="metric">23% system-wide</span></div>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Population Health & Advanced Practice Excellence</div>
+                <div class="achievement">Implemented integrated <strong>Behavioral Health Counselors</strong> in primary care practices, improving population health outcomes for high-risk patients</div>
+                <div class="achievement">Established area care teams focused on high-risk patient populations, reducing emergency department utilization by <span class="metric">18%</span></div>
+                <div class="achievement">Led advanced practice workforce planning initiatives, optimizing <strong>APP-physician collaboration models</strong> across all practice sites</div>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Operational Innovation & Performance Improvement</div>
+                <div class="achievement">Built Central Referral Authorization team, streamlining care coordination and reducing authorization delays by <span class="metric">31%</span></div>
+                <div class="achievement">Deployed <strong>artificial intelligence solutions</strong> for in-basket management and ambient scribing, improving provider efficiency by <span class="metric">27%</span></div>
+                <div class="achievement">Created After-hours Care team structure, reducing on-call burden for providers while maintaining <span class="metric">24/7 patient access</span></div>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Team-Based Care & Provider Experience</div>
+                <div class="achievement">Championed team-based care delivery models resulting in <span class="metric">94% provider satisfaction scores</span> (<span class="metric">15% above national benchmark</span>)</div>
+                <div class="achievement">Led implementation of "inboxology" workflow optimization, reducing provider administrative time by <span class="metric">22%</span></div>
+                <div class="achievement">Established various EHR efficiency tools enhancing clinical workflow and documentation quality</div>
+            </div>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Regional Director Operations</div>
+            <div class="dates">September 2015 – August 2021</div>
+            <div class="job-description">
+                Managed daily operations, financial performance, and strategic growth for <span class="metric">4 ambulatory healthcare facilities</span> and <span class="metric">7 Family Medicine practices</span>. Led <span class="metric">180 direct and indirect reports</span> including <span class="metric">35 physicians and advanced practice providers</span> across <span class="metric">14 clinical departments</span>.
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Financial & Operational Excellence</div>
+                <div class="achievement">Achieved <span class="metric">$22M net revenue</span> performance with <span class="metric">$4M net income</span> budget accountability across academic and community sites</div>
+                <div class="achievement">Enhanced financial sustainability through revenue cycle optimization, reducing denials by <span class="metric">28%</span> and increasing productivity <span class="metric">19%</span></div>
+                <div class="achievement">Led <span class="metric">3 family medicine practice startups</span> from conception through operational excellence, including facility development and provider onboarding</div>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Quality & Compliance Leadership</div>
+                <div class="achievement">Ensured <strong>Joint Commission and CAP Laboratory Accreditation</strong> compliance across all facilities and service lines</div>
+                <div class="achievement">Implemented <strong>Patient Centered Medical Home (PCMH)</strong> model, achieving recognition for care quality and patient experience excellence</div>
+                <div class="achievement">Established quality improvement processes delivering measurable outcomes in patient safety and clinical effectiveness</div>
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Strategic Innovation & Process Improvement</div>
+                <div class="achievement">Expert practitioner of <strong>Lean methodologies</strong> including huddling, Plan-Do-Check-Act cycles, visual management, A3 process improvement</div>
+                <div class="achievement">Built central services infrastructure (scheduling, scanning, patient experience, hiring) generating operational efficiencies of <span class="metric">24%</span></div>
+                <div class="achievement">Led strategic initiatives through LGH Engagement Council, Physician Council, and Physician Wellness Committee participation</div>
+            </div>
+        </div>
+
+        <div class="job">
+            <div class="company">PENNSYLVANIA COLLEGE OF HEALTH SCIENCES</div>
+            <div class="location">Lancaster, PA</div>
+            <div class="job-title">Adjunct Professor</div>
+            <div class="dates">January 2014 – July 2019</div>
+            <div class="job-description">
+                Delivered executive education in <strong>Healthcare Finance</strong>, <strong>Principles of Healthcare Administration</strong>, and <strong>Healthcare Accounting</strong> through accelerated 5-week curricula in online and in-person formats. Contributed to academic mission while maintaining operational leadership responsibilities.
+            </div>
+        </div>
+
+        <div class="job">
+            <div class="company">LANCASTER GENERAL HEALTH PHYSICIANS</div>
+            <div class="location">Lancaster, PA</div>
+            <div class="job-title">Director of Operations</div>
+            <div class="dates">August 2011 – September 2015</div>
+            <div class="job-description">
+                Directed operations for <span class="metric">9 primary care practices</span> with <span class="metric">54 physicians, physician assistants, and certified nurse practitioners</span>, plus <span class="metric">156 clinical and clerical support staff</span>. Coordinated startup of <span class="metric">3 family medicine practices</span> with comprehensive oversight of financial management, construction, equipment procurement, and operational workflow development.
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Multi-Site Practice Leadership</div>
+                <div class="achievement">Enhanced organizational financial sustainability through revenue cycle improvements, increasing collections by <span class="metric">21%</span></div>
+                <div class="achievement">Implemented central services model for scheduling, scanning, patient experience, and hiring, reducing operational costs <span class="metric">16%</span></div>
+                <div class="achievement">Led strategic committees guiding physician services direction and long-term organizational planning</div>
+            </div>
+        </div>
+
+        <div class="job military">
+            <div class="company">UNITED STATES AIR FORCE – MEDICAL SERVICE CORPS</div>
+            <div class="location">Edwards, CA</div>
+            <div class="job-title">Group Practice Manager, 95th Medical Group</div>
+            <div class="dates">June 2007 – July 2011</div>
+            <div class="job-description">
+                Led comprehensive healthcare operations for <span class="metric">8 specialty clinics</span> with <span class="metric">$24.4M budget accountability</span>, including Family Health, Mental Health, Pediatrics, Physical Therapy, Flight Medicine, Optometry, and Occupational Health serving <span class="metric">40,000+ patients annually</span>.
+            </div>
+            
+            <div class="subsection">
+                <div class="subsection-header">Strategic Healthcare Operations Leadership</div>
+                <div class="achievement">Managed <span class="metric">40K+ annual patient visits</span> with comprehensive oversight of RVUs, coding, appointment management, and <span class="metric">8K patient empanelment</span></div>
+                <div class="achievement">Implemented <strong>Patient Centered Medical Home</strong> model, establishing <span class="metric">Air Force benchmark standard</span> adopted across <span class="metric">74 treatment facilities</span></div>
+                <div class="achievement">Provided strategic recommendations to Board of Directors through regular briefings, reports, and performance analysis</div>
+            </div>
+            
+            <div class="job-title" style="margin-top: 20px; color: #dc2626;">Medical Operations Battle Captain</div>
+            <div class="dates">April 2010 – October 2010</div>
+            <div style="font-weight: 600; color: #dc2626; margin-bottom: 10px;">Regional Command East, 101st Airborne Division, Bagram Air Base, Afghanistan</div>
+            <div class="job-description">
+                Orchestrated complex <strong>medical evacuation operations</strong> supporting <span class="metric">40,000 soldiers, airmen, sailors, marines, and DoD civilians</span> across theater of operations. Coordinated <span class="metric">4,235 MEDEVAC missions</span> with <span class="metric">4,700 patients evacuated</span> under extreme operational conditions.
+            </div>
+            <div class="achievement">Developed innovative analytical tools from MEDEVAC database, <strong>influencing battle commanders' strategic decision-making</strong></div>
+            <div class="achievement">Demonstrated <strong>crisis leadership</strong> managing life-critical operations in high-stakes, resource-constrained environment</div>
+            <div class="achievement">Coordinated <strong>multi-service healthcare logistics</strong> across complex operational theater</div>
+            
+            <div class="job-title" style="margin-top: 20px; color: #dc2626;">Medical Logistics Flight Commander</div>
+            <div class="dates">May 2007 – June 2009</div>
+            <div class="job-description">
+                Led <span class="metric">15-person team</span> managing comprehensive medical supply chain including pharmaceuticals (<span class="metric">$4.5M annually</span>), medical equipment (<span class="metric">$4.2M value</span>), <span class="metric">14 facilities</span> (<span class="metric">$44M replacement value</span>), and vehicle fleet management (<span class="metric">12 vehicles</span> including <span class="metric">6 ambulances</span>).
+            </div>
+            <div class="achievement">Served as medical representative on <strong>Emergency Operations Center</strong> providing command and control for aircraft crashes and natural disasters</div>
+            <div class="achievement">Managed facility projects totaling <span class="metric">$5.8M</span> with accountability for operational continuity and emergency preparedness</div>
+        </div>
+
+        <div class="job">
+            <div class="company">DHI COMPUTING SERVICES</div>
+            <div class="location">Provo, UT</div>
+            <div class="job-title">Financial Applications Consultant</div>
+            <div class="dates">May 2002 – August 2005</div>
+            <div class="job-description">
+                Led client conversion initiatives for FPS processing system, <span class="metric">increasing annual revenues to $3.1M</span>. Provided specialized training and compliance support for CFOs and Accounting Managers in government accounting guidelines, preventing costly penalties and ensuring regulatory compliance.
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">Education & Professional Development</div>
+        <div class="education-item">
+            <span class="degree">Master of Healthcare Administration</span> | <span class="school">University of Utah, Salt Lake City, UT</span> | <span class="year">May 2007</span>
+        </div>
+        <div class="education-item">
+            <span class="degree">Master of Business Administration</span> | <span class="school">University of Utah, Salt Lake City, UT</span> | <span class="year">May 2007</span>
+        </div>
+        <div class="education-item">
+            <span class="degree">Bachelor of Science, Finance and Economics</span> | <span class="school">Utah State University, Logan, UT</span> | <span class="year">May 2001</span>
+        </div>
+        <div style="margin-left: 20px; font-style: italic; color: #6b7280;">Minor: Public Relations</div>
+        
+        <div class="subsection" style="margin-top: 20px;">
+            <div class="subsection-header">Advanced Leadership Development</div>
+            <div class="achievement">Leadership Lancaster Core Class 2014 Graduate</div>
+            <div class="achievement">Squadron Officer School via Correspondence (Professional Military Education)</div>
+            <div class="achievement">University of Utah Hospital - Otolaryngology Department Internship</div>
+            <div class="achievement">Utah Regional Leadership Education in Neurodevelopmental Disabilities Program</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">Professional Credentials & Recognition</div>
+        <div style="font-size: 14pt; font-weight: 600; color: #dc2626; margin-bottom: 20px;">
+            Fellow, American College of Healthcare Executives (FACHE) | December 2019 – 2024
+        </div>
+        
+        <div class="subsection">
+            <div class="subsection-header">Awards & Recognition</div>
+            <div class="award">Penn Medicine LG Health <span class="metric">CEO Award</span> (2020)</div>
+            <div class="award"><span class="metric">Group Practice Manager of the Year</span>, Air Force Materiel Command (2010)</div>
+            <div class="award"><span class="metric">Installation Company Grade Officer of the Quarter</span>, Edwards Air Force Base (Q3 2009)</div>
+            <div class="award"><span class="metric">Medical Logistics Officer of the Year</span>, Air Force Materiel Command (2009)</div>
+            <div class="award"><span class="metric">Joint Service Commendation Medal</span> | <span class="metric">Joint Service Achievement Medal</span></div>
+            <div class="award">Graduate Teaching Assistantship Recipient – Eccles School of Business, University of Utah</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-header">Community Leadership & Service</div>
+        
+        <div class="subsection">
+            <div class="subsection-header">Current Board Service</div>
+            <div class="achievement">Lampeter Strasburg Township Park and Recreation Board</div>
+            <div class="achievement">Rocky Springs Carousel Association Board of Directors</div>
+            <div class="achievement">Congregation Leader – The Church of Jesus Christ of Latter-day Saints</div>
+        </div>
+        
+        <div class="subsection">
+            <div class="subsection-header">Previous Community Engagement</div>
+            <div class="achievement">YMCA Board Member (2012-2014)</div>
+            <div class="achievement">Boy Scouts of America – Charter Representative & Merit Badge Counselor (Personal Management)</div>
+            <div class="achievement">Youth Soccer and Basketball Coach (2008-2010)</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        References and detailed performance metrics available upon request
+    </div>
+</body>
+</html>
